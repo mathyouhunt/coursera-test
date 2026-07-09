@@ -1,0 +1,10 @@
+{
+  "engagement": "ACME external assessment 2026-Q1 — authorization ref #1234",
+  "confirmed": false,
+  "targets": [
+    "10.10.0.0/24",
+    "192.168.56.0/24",
+    "app.staging.example.com",
+    "api.staging.example.com"
+  ]
+}
